@@ -1,0 +1,40 @@
+
+body{
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
+    grid-template-rows: 15vh 10vh 60vh 15vh;
+    align-items: stretch;
+    justify-items: center;
+}
+nav{
+    grid-column: 1/2;
+    grid-row: 3/4;
+}
+img{
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+main h1{
+    grid-column: 2/3;
+    grid-row: 1/2;
+}
+footer{
+    grid-column: 2/3;
+    grid-row: 4/5;
+}
+nav{
+    grid-column: 1/2;
+    grid-row: 3/4;
+}
+main{
+    grid-column: 2/3;
+    grid-row: 3/4;
+}
+
+aside{
+    grid-column: 1/2;
+    grid-row: 4/5;
+}
+h3{
+    justify-self: center;
+}
